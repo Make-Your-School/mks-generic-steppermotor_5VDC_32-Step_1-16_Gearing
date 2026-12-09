@@ -29,7 +29,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Steppermotor-28BYJ-48.ino");
+    Serial.println("Schrittmotor-28BYJ_48.ino");
 
     meinMotor.setSpeed(drehzahl);
 }

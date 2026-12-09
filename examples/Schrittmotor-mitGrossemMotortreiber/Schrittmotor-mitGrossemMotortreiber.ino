@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Steppermotor-mit-großem-Motortreiber.ino");
+    Serial.println("Schrittmotor-mitGrossemMotortreiber.ino");
 
     // verbinde mit dem Motortreiber
     Motor.begin(treiberAdresse);
