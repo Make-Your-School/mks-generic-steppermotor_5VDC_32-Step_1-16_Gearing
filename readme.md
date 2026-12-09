@@ -15,6 +15,9 @@ repo_part: "steppermotor_5VDC_32-Step_1-16_Gearing"
 product_url: "https://www.adafruit.com/product/858"
 clone_url: "https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing.git"
 embedded_example_file: "examples/Schrittmotor-28BYJ_48/Schrittmotor-28BYJ_48.ino"
+arduino_libraries:
+    - 'Grove I2C Motor Driver v1.3'
+    - 'Stepper'
 status: 'active'
 difficulty: 'advanced'
 ---
