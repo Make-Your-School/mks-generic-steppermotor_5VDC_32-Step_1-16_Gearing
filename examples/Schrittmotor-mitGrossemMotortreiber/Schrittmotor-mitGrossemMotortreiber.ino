@@ -1,5 +1,6 @@
 // Beispiel um den Stepper-Motor mit dem I2C Motortreiber zu steuern.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing
 
 #include <Grove_I2C_Motor_Driver.h>
 

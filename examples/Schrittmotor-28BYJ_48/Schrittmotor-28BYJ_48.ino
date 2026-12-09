@@ -1,5 +1,6 @@
 // Beispiel für den Stepper-Motor 28BYJ-48.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing
 
 #include <Stepper.h>
 
